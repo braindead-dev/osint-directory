@@ -158,10 +158,10 @@ export const tools: Tool[] = [
     categories: ['Username', 'Social Media', 'Free', 'Github']
   },
   {
-    name: 'User Search',
-    description: 'Find someone by username, email, phone number, or picture across social networks, dating sites, forums, and more.',
-    url: 'http://www.usersearch.org',
-    categories: ['Username', 'Social Media', 'Free']
+    name: 'UserSearch',
+    description: 'Username, email and phone research with integrated premium OSINT data. Some username checks need no account; full access requires an account and premium data is paid.',
+    url: 'https://usersearch.com/',
+    categories: ['Username', 'Email', 'Phone', 'Social Media', 'Free', 'Paid']
   },
   {
     name: 'User Searcher',
